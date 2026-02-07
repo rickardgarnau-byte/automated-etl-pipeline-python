@@ -1,2 +1,0 @@
-FROM
-    sakila.main.film;

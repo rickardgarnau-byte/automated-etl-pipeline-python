@@ -1,0 +1,4 @@
+SELECT
+    *
+FROM
+    staging.film
