@@ -54,8 +54,8 @@ Interactive BI dashboard built with Evidence, featuring filterable sales data by
 
 ```bash
 # 1. Clone the repo
-git clone <repo-url>
-cd <repo-name>
+git clone https://github.com/rickardgarnau-byte/automated-etl-pipeline-python/tree/main
+cd automated-etl-pipeline-python
 
 # 2. Install dependencies
 pip install duckdb pandas matplotlib jupyter
