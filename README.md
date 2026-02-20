@@ -1,6 +1,8 @@
 # Sakila BI & ETL Pipeline
 
-Business Intelligence analysis and ETL pipeline built on the Sakila movie rental database using DuckDB, Pandas and Evidence.
+Business Intelligence analysis and ETL pipeline built on the Sakila movie rental database using DuckDB, Pandas, and Evidence.
+
+---
 
 ## Tech Stack
 
@@ -10,54 +12,64 @@ Business Intelligence analysis and ETL pipeline built on the Sakila movie rental
 - **Evidence** – BI dashboard framework
 - **Jupyter Notebook** – Interactive analysis
 
+---
+
 ## Project Structure
 
 ```
 ├── dashboard/
 │   ├── pages/
-│   │   ├── index.md          # Evidence dashboard home
-│   │   └── sakila.md         # Sakila dashboard page
-│   ├── sources/              # Evidence data sources
-│   └── evidence.config.yaml  # Evidence configuration
+│   │   ├── index.md              # Evidence dashboard home
+│   │   └── sakila.md             # Sakila dashboard page
+│   ├── sources/                  # Evidence data sources
+│   └── evidence.config.yaml      # Evidence configuration
 ├── data/
-│   └── sakila.db             # DuckDB database
+│   └── sakila.db                 # DuckDB database
 ├── sql/
-│   └── load_sakila.sql       # Database ingestion script
+│   └── load_sakila.sql           # Database ingestion script
 └── sakila-bi-etl-pipeline.ipynb  # Main analysis notebook
 ```
+
+---
 
 ## Analysis Overview
 
 ### Task 1 – SQL Queries & Exploration
 
-- Movies longer than 3 hours
-- Title search with ILIKE
-- Descriptive statistics (min, avg, median, max)
-- Top 10 most expensive movies per rental day
-- Top 10 actors by number of movies
-- Genre breakdown per actor
-- Customer distribution by country
-- Revenue by movie rating
-- Employee of the Month by total sales
-- Average rental duration per movie
+| Query | Description |
+|-------|-------------|
+| a | Movies longer than 3 hours |
+| b | Title search using `ILIKE '%love%'` |
+| c | Descriptive statistics on film length (min, avg, median, max) |
+| d | Top 10 most expensive movies per rental day |
+| e | Top 10 actors by number of movies |
+| f1 | Actor with most appearances per genre |
+| f2 | Top 5 countries by number of registered customers |
+| f3 | Revenue breakdown by movie rating |
+| f4 | Employee of the Month by total processed payments |
+| f5 | Movies customers keep the longest on average before returning |
 
 ### Task 2 – Visualizations
 
-- Top 5 customers by total spend (bar chart)
-- Total revenue per film category (bar chart)
+- **Top 5 customers by total spend** — horizontal bar chart
+- **Total revenue per film category** — horizontal bar chart
 
-### Dashboard
+---
+
+## Dashboard
 
 Interactive BI dashboard built with Evidence, featuring filterable sales data by category and year.
 
-## How to Run
+---
+
+## Getting Started
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/rickardgarnau-byte/automated-etl-pipeline-python/tree/main
+git clone https://github.com/rickardgarnau-byte/automated-etl-pipeline-python
 cd automated-etl-pipeline-python
 
-# 2. Install dependencies
+# 2. Install Python dependencies
 pip install duckdb pandas matplotlib jupyter
 
 # 3. Run the notebook
@@ -68,3 +80,9 @@ cd dashboard
 npm install
 npm run dev
 ```
+
+---
+
+## Author
+
+Rickard Garnau
